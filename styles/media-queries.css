@@ -1,0 +1,56 @@
+/* Default (Mobile First) */
+.box
+{
+background:blue;
+color:white;
+padding:50px;
+text-align:center;
+}
+/* Tablet */
+@media (min-width:768px)
+{
+.box
+{
+background:green;
+}
+}
+/* Desktop */
+@media (min-width:1024px)
+{
+.box
+{
+background:red;
+}
+}
+/* Mobile (default) */
+.layout
+{
+display:block;
+}
+.item
+{
+background:orange;
+margin:10px;
+padding:20px;
+}
+/* Tablet */
+@media (min-width:768px)
+{
+.layout
+{
+display:flex;
+}
+}
+/* Desktop */
+@media (min-width:1024px)
+{
+.item
+{
+flex:1;
+}
+}
+.responsive-img
+{
+width:100%;
+height:auto;
+}

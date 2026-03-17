@@ -1,0 +1,104 @@
+/* Float Image */
+.float-img
+{
+float:left;
+margin:10px;
+}
+/* Clear float */
+.clear
+{
+clear:both;
+}
+/* Two Column Layout */
+.left
+{
+float:left;
+width:50%;
+background:lightblue;
+padding:20px;
+}
+.right
+{
+float:right;
+width:50%;
+background:lightgreen;
+padding:20px;
+}
+/* Three Column Layout */
+.col
+{
+float:left;
+width:33.33%;
+background:orange;
+padding:20px;
+box-sizing:border-box;
+border:1px solid white;
+}
+/* Clearfix */
+.clearfix::after
+{
+content:"";
+display:block;
+clear:both;
+}
+.float-container
+{
+background:#eee;
+padding:10px;
+}
+.box
+{
+float:left;
+width:30%;
+background:skyblue;
+margin:10px;
+padding:20px;
+}
+.equal-col
+{
+float:left;
+width:33.33%;
+background:lightcoral;
+padding:40px;
+box-sizing:border-box;
+border:2px solid white;
+}
+.grid-row
+{
+width:100%;
+}
+.grid-col-4
+{
+float:left;
+width:33.33%;
+background:lightgreen;
+padding:20px;
+border:1px solid white;
+box-sizing:border-box;
+}
+@media (max-width:768px)
+{
+.left,
+.right,
+.col,
+.equal-col,
+.grid-col-4
+{
+width:100%;
+float:none;
+}
+}
+.mag-img { float:left; margin:10px; }
+
+.main { float:left; width:70%; background:#ddd; padding:20px; }
+.sidebar { float:right; width:30%; background:#aaa; padding:20px; }
+
+@media (max-width:768px)
+{
+.main, .sidebar
+{
+width:100%;
+float:none;
+}
+}
+

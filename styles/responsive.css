@@ -1,0 +1,9 @@
+.block-demo { display:block; background:lightblue; }
+.inline-demo { display:inline; background:orange; }
+.inline-block-demo { display:inline-block; background:green; padding:10px; }
+.hide-demo { display:none; }
+
+@media (max-width:768px)
+{
+.inline-block-demo { display:block; }
+}
